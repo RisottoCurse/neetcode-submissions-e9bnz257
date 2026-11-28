@@ -1,0 +1,27 @@
+class Solution:
+    def isAnagram(self, s: str, t: str) -> bool:
+        if len(s) != len(t):
+            return False
+
+        map1: dict[str, int] = {}
+        map2: dict[str, int] = {}
+
+        for i in range(len(s)):
+            map1[s[i]] = map1.get(s[i], 0) + 1
+            map2[t[i]] = map2.get(t[i], 0) + 1
+            # dictionary.get(key, default_value)
+
+        return map1 == map2
+
+        
+
+        
+        
+
+
+
+        
+
+        
+
+        
